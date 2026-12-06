@@ -2,6 +2,8 @@
 name = "sigmaos_agent_langchain"
 version = "0.1.0"
 edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS agent-langchain component"
 
 [lib]
 name = "sigmaos_agent_langchain"
