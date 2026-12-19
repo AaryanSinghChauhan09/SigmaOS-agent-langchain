@@ -1,6 +1,6 @@
 ---
 name: sigmaos-agent-langchain-maintenance
-description: Maintain SigmaOS-agent-langchain (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-agent-langchain (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-agent-langchain Maintenance & Parity Skill
