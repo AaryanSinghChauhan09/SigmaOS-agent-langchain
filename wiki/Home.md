@@ -1,6 +1,6 @@
 # SigmaOS-agent-langchain
 
-GitHub description is a placeholder; component scope remains unclassified.
+LangChain integration.
 
 ## Overview
 
