@@ -1,6 +1,6 @@
 # SigmaOS-agent-langchain
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Scaffold stub — consolidated into SigmaOS-herdr
 - **Language:** Rust · **Maturity:** unknown
 - **Implementation:** Rust crate — 1 source file(s), ~128 non-empty LOC
 - **Tests:** none detected
