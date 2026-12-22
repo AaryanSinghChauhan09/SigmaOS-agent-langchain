@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** LangChain integration.
+- **Description:** Scaffold stub — consolidated into SigmaOS-herdr
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-agent-langchain` · Version `0.1.0` · Kind `service_daemon` · Category `System Services`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
